@@ -310,9 +310,10 @@
             <span class="project-badge badge-live">Complete</span>
           </div>
           <div class="project-desc">
-            FHIR R4 &rarr; Snowflake &rarr; dbt &rarr; Dagster.
-            <span class="project-stat"><span class="hi">257K denied claims &middot; 51.9% denial rate &middot; $1.2M+ systematic denied amount.</span></span>
-            CARC-based classification — systematic rules vs. default bucket. T2D+CKD RWE cohort. 12 dbt models, 73 tests, CI green.
+            FHIR R4 &rarr; Python &rarr; Snowflake &rarr; dbt &rarr; Dagster.
+            <span class="project-stat"><span class="hi">257K denied claims &middot; ~27.6K systematic &middot; $1.2M+ denied amount.</span></span>
+            Classifies every denial by CARC code: systematic denials with a defined upstream fix vs. the default CARC 16 bucket, so teams fix root causes instead of reworking claims one at a time. CMS-modeled data, plus a T2D+CKD real-world-evidence cohort.
+            <span class="project-stat">12 dbt models &middot; 73 dbt + 40 pytest tests &middot; CI green.</span>
           </div>
         </div>
 
@@ -324,9 +325,10 @@
             <span class="project-badge badge-live">Complete</span>
           </div>
           <div class="project-desc">
-            Kafka &rarr; LLM tool-use &rarr; Snowflake &rarr; dbt.
-            <span class="project-stat"><span class="hi">~85% of claims resolved without an LLM call</span> &mdash; deterministic NCCI-style rules gate, sub-ms. 10% holdout arm built to measure lift.</span>
-            Tiered action router: 3-condition auto-correct gate (FCA defense) &rarr; append-only audit log &rarr; kill-switch. Feedback loop compares intervention vs. holdout denial rates; drift activates the kill-switch only when the shift is statistically significant and material. <span class="project-stat">$0.0119/claim measured live.</span> 284 tests, CI green.
+            Kafka &rarr; Python &rarr; Snowflake &rarr; dbt.
+            <span class="project-stat"><span class="hi">~85% of claims resolved with no LLM call &middot; $0.0119/claim measured live.</span></span>
+            An NCCI-style rules gate screens each claim before submission; Claude tool-use takes edge cases and high-value failures. Auto-corrections pass a 3-condition gate into an append-only audit log, and a kill switch trips only on significant, material drift against a 10% holdout.
+            <span class="project-stat">284 tests &middot; CI green.</span>
           </div>
         </div>
 
@@ -339,8 +341,9 @@
           </div>
           <div class="project-desc">
             FHIR R4 &rarr; Snowflake &rarr; dbt &rarr; Dagster.
-            <span class="project-stat"><span class="hi">25,958 records &middot; 226 patients &middot; 6 enrichment categories.</span></span>
-            LLM enrichment cross-validated by LLM-as-Judge + deterministic rules engine. Every record routes to <span class="hi">Gold</span> (trusted) or <span class="hi">Review</span> (explainable reason, always traceable). Dual-validation: neither LLM nor rules engine alone decides.
+            <span class="project-stat"><span class="hi">226 Synthea patients &middot; 25,958 source rows &middot; 6 enrichment categories.</span></span>
+            Pydantic-validated LLM enrichment is cross-checked by a deterministic rules engine and an LLM-as-Judge blind audit, so neither decides alone. Every enriched record routes to <span class="hi">Gold</span> (trusted) or <span class="hi">Review</span> with an explainable, traceable reason.
+            <span class="project-stat">36 pytest tests &middot; CI green.</span>
           </div>
         </div>
 
@@ -352,9 +355,10 @@
             <span class="project-badge badge-live">Complete</span>
           </div>
           <div class="project-desc">
-            Airflow &rarr; S3 &rarr; Athena &rarr; Power BI &middot; Terraform IaC.
-            <span class="project-stat"><span class="hi">+92% Sharpe ratio premium</span> for AI-native builders vs. integrators.</span>
-            Directional result on 10 stocks. 184 pytest tests &middot; SEC EDGAR + FRED + live market data.
+            Airflow &rarr; S3 &rarr; Glue &rarr; Athena &rarr; Power BI &middot; Terraform IaC.
+            <span class="project-stat"><span class="hi">+92% Sharpe ratio premium for companies that build their own AI vs. integrators.</span></span>
+            Four Airflow DAGs load market prices, SEC 10-K capex and FRED data into Hive-partitioned Parquet on S3, queried through Glue and Athena. GitHub Actions CI with CodeQL. Directional result on 10 large-cap stocks, Jan 2023&ndash;Q1 2026.
+            <span class="project-stat">184 pytest tests &middot; CI green.</span>
           </div>
         </div>
       </div>
