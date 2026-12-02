@@ -286,16 +286,16 @@
         <span class="tag">SQL</span>
         <span class="tag">Snowflake</span>
         <span class="tag">dbt</span>
-        <span class="tag">Dagster</span>
         <span class="tag">Airflow</span>
+        <span class="tag">Dagster</span>
         <span class="tag">Apache Kafka</span>
         <span class="tag">AWS</span>
         <span class="tag">Terraform</span>
-        <span class="tag">FHIR R4</span>
-        <span class="tag">RCM</span>
-        <span class="tag">LLM Tool-Use</span>
-        <span class="tag">LLM Enrichment</span>
         <span class="tag">Docker</span>
+        <span class="tag">CI/CD</span>
+        <span class="tag">pytest</span>
+        <span class="tag">HL7 FHIR R4</span>
+        <span class="tag">LLM Tool-Use</span>
       </div>
     </div>
 
@@ -304,25 +304,10 @@
       <div class="projects">
         <div class="project">
           <div class="project-header">
-            <a href="https://github.com/ericg1212/healthcare-claims-pipeline" target="_blank" rel="noopener">
-              Denied: Healthcare Claims Intelligence Pipeline
-            </a>
-            <span class="project-badge badge-live">Complete</span>
-          </div>
-          <div class="project-desc">
-            FHIR R4 &rarr; Python &rarr; Snowflake &rarr; dbt &rarr; Dagster.
-            <span class="project-stat"><span class="hi">257K denied claims &middot; ~27.6K systematic &middot; $1.2M+ denied amount.</span></span>
-            Classifies every denial by CARC code: systematic denials with a defined upstream fix vs. the default CARC 16 bucket, so teams fix root causes instead of reworking claims one at a time. CMS-modeled data, plus a T2D+CKD real-world-evidence cohort.
-            <span class="project-stat">12 dbt models &middot; 73 dbt + 40 pytest tests &middot; CI green.</span>
-          </div>
-        </div>
-
-        <div class="project">
-          <div class="project-header">
             <a href="https://github.com/ericg1212/agentic-rcm-pipeline" target="_blank" rel="noopener">
               Cleared: Agentic RCM Prevention Pipeline
             </a>
-            <span class="project-badge badge-live">Complete</span>
+            <span class="project-badge badge-live">Streaming</span>
           </div>
           <div class="project-desc">
             Kafka &rarr; Python &rarr; Snowflake &rarr; dbt.
@@ -331,13 +316,26 @@
             <span class="project-stat">284 tests &middot; CI green.</span>
           </div>
         </div>
-
+        <div class="project">
+          <div class="project-header">
+            <a href="https://github.com/ericg1212/healthcare-claims-pipeline" target="_blank" rel="noopener">
+              Denied: Healthcare Claims Intelligence Pipeline
+            </a>
+            <span class="project-badge badge-live">Claims Analytics</span>
+          </div>
+          <div class="project-desc">
+            FHIR R4 &rarr; Python &rarr; Snowflake &rarr; dbt &rarr; Dagster.
+            <span class="project-stat"><span class="hi">257K denied claims &middot; ~27.6K systematic &middot; $1.2M+ denied amount.</span></span>
+            Classifies every denial by CARC code: systematic denials with a defined upstream fix vs. the default CARC 16 bucket, so teams fix root causes instead of reworking claims one at a time. CMS-modeled data, plus a T2D+CKD real-world-evidence cohort.
+            <span class="project-stat">12 dbt models &middot; 73 dbt + 40 pytest tests &middot; CI green.</span>
+          </div>
+        </div>
         <div class="project">
           <div class="project-header">
             <a href="https://github.com/ericg1212/ai-healthcare-pipeline" target="_blank" rel="noopener">
               Trust but Verify: Clinical AI Governance Engine
             </a>
-            <span class="project-badge badge-live">Complete</span>
+            <span class="project-badge badge-live">AI Governance</span>
           </div>
           <div class="project-desc">
             FHIR R4 &rarr; Snowflake &rarr; dbt &rarr; Dagster.
@@ -346,13 +344,12 @@
             <span class="project-stat">36 pytest tests &middot; CI green.</span>
           </div>
         </div>
-
         <div class="project">
           <div class="project-header">
             <a href="https://github.com/ericg1212/sharpe-premium-pipeline" target="_blank" rel="noopener">
               Own the Model, Own the Returns: Sharpe Premium Pipeline
             </a>
-            <span class="project-badge badge-live">Complete</span>
+            <span class="project-badge badge-live">Fintech</span>
           </div>
           <div class="project-desc">
             Airflow &rarr; S3 &rarr; Glue &rarr; Athena &rarr; Power BI &middot; Terraform IaC.
