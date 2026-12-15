@@ -7,8 +7,8 @@
   <meta name="description" content="Eric B. Grynspan — Data Engineer specializing in real-time RCM prevention, Kafka streaming, LLM tool-use, FHIR R4, and AI enrichment. Snowflake, dbt, Dagster, AWS. New York, NY." />
   <meta name="keywords" content="Eric B. Grynspan, Eric Grynspan, Data Engineer, healthcare data, RCM, revenue cycle management, prior authorization, Kafka, streaming, FHIR, Snowflake, dbt, Dagster, Airflow, AWS, LLM governance, New York" />
   <meta property="og:title" content="Eric B. Grynspan | Data Engineer" />
-  <meta property="og:description" content="Data Engineer who owns the pipeline end to end: healthcare and financial data, production since 2017. Kafka, Snowflake, dbt, Python." />
-  <meta property="og:url" content="https://ericg1212.github.io" />
+  <meta property="og:description" content="Data Engineer who owns the pipeline end to end: healthcare and financial data. Kafka, Snowflake, dbt, Python. Deterministic controls, measured results, audit-ready by design." />
+    <meta property="og:url" content="https://ericg1212.github.io" />
   <meta property="og:type" content="website" />
   <meta property="og:image" content="https://ericg1212.github.io/img/og.png" />
   <meta property="og:image:width" content="1280" />
@@ -127,6 +127,11 @@
       color: var(--text-muted);
       margin-bottom: 0.75rem;
     }
+
+    .principles { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.55rem; }
+    .principles li { font-size: 0.86rem; line-height: 1.6; color: var(--text-muted); padding-left: 0.9rem; border-left: 2px solid var(--border, #2a3a52); }
+    .principles strong { display: block; color: var(--text); font-weight: 600; font-size: 0.9rem; }
+    .principles-section { margin-bottom: 2.5rem; }
 
     .stack-section {
       margin-bottom: 2.5rem;
@@ -277,8 +282,19 @@
       </div>
       <div class="role">Data Engineer who owns the pipeline end to end &mdash; Healthcare &amp; Financial Data</div>
       <p class="bio">
-        I own data pipelines end to end, from ingestion through controls, tests, and monitoring. I've worked with production data since 2017 across healthcare and finance. At Siemens I ran the financial ETL behind month-end reporting and cut it from 4-6 hours to 30 minutes. Today I own the four public pipelines below end to end: 600+ automated tests, with deterministic controls built in.
+        I own data pipelines end to end, from ingestion through controls, tests, and monitoring, with production experience across healthcare and finance. At Siemens I ran the financial ETL behind month-end reporting and cut it from 4-6 hours to 30 minutes. Today I own the four public pipelines below end to end: 600+ automated tests, with deterministic controls built in.
       </p>
+    </div>
+
+    <div class="principles-section">
+      <div class="section-label">How I work</div>
+      <ul class="principles">
+        <li><strong>Deterministic first, AI where it earns its cost</strong>Rules resolve ~85% of claims with no model call; the LLM takes only the ambiguous and high-value cases, at $0.0119 per claim measured live.</li>
+        <li><strong>Impact proven against a control</strong>A 10% holdout arm measures lift against a baseline instead of asserting it; drift monitoring trips a kill-switch when results degrade.</li>
+        <li><strong>Audit-ready by design</strong>Every automated action records the rule behind it; every AI output is cross-checked and routed to trusted or review with a stated reason.</li>
+        <li><strong>Production discipline</strong>600+ automated tests, CI and CodeQL on every repo, idempotent MERGE loads, and a dead-letter queue with durable quarantine.</li>
+        <li><strong>End-to-end ownership</strong>Design, build, testing, deployment, and monitoring on all four pipelines below.</li>
+      </ul>
     </div>
 
     <div class="stack-section">
@@ -302,7 +318,7 @@
     </div>
 
     <div class="projects-section">
-      <div class="section-label">Work</div>
+      <div class="section-label">Selected work</div>
       <div class="projects">
         <div class="project">
           <div class="project-header">
@@ -347,13 +363,13 @@
         <div class="project">
           <div class="project-header">
             <a href="https://github.com/ericg1212/sharpe-premium-pipeline" target="_blank" rel="noopener">
-              Own the Model, Own the Returns: Sharpe Premium Pipeline
+              Sharpe Premium: Own the Model, Own the Returns
             </a>
           </div>
           <div class="project-desc">
             Airflow &rarr; S3 &rarr; Glue &rarr; Athena &rarr; Power BI &middot; Terraform IaC.
             <span class="project-stat"><span class="hi">+92% Sharpe ratio premium for companies that build their own AI vs. integrators.</span></span>
-            Four Airflow DAGs load market prices, SEC 10-K capex and FRED data into Hive-partitioned Parquet on S3, queried through Glue and Athena. GitHub Actions CI with CodeQL. Directional result on 10 large-cap stocks, Jan 2023&ndash;Q1 2026.
+            Four Airflow DAGs load market prices, SEC 10-K capex and FRED data into Hive-partitioned Parquet on S3, queried through Glue and Athena. GitHub Actions CI with CodeQL. Directional result on 10 large-cap stocks, over three years of market data.
             <span class="project-stat">184 pytest tests &middot; CI green.</span>
           </div>
         </div>
