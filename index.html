@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="google-site-verification" content="eVzWIsogCGkHMmEOoj4unOGnMfmTgHqXQ8mSXve-X8g" />
-  <meta name="description" content="Eric B. Grynspan — Data Engineer specializing in real-time RCM prevention, Kafka streaming, LLM tool-use, FHIR R4, and AI enrichment. Snowflake, dbt, Dagster, AWS. New York, NY." />
+  <meta name="description" content="Eric B. Grynspan — Data Engineer, healthcare and fintech: real-time claims denial prevention, Kafka streaming, LLM tool-use, FHIR R4, and market-data pipelines on Airflow and AWS. Snowflake, dbt, Dagster. New York, NY." />
   <meta name="keywords" content="Eric B. Grynspan, Eric Grynspan, Data Engineer, healthcare data, RCM, revenue cycle management, prior authorization, Kafka, streaming, FHIR, Snowflake, dbt, Dagster, Airflow, AWS, LLM governance, New York" />
   <meta property="og:title" content="Eric B. Grynspan | Data Engineer" />
   <meta property="og:description" content="Data Engineer, healthcare and fintech. Kafka, Snowflake, dbt, Python. Deterministic controls, measured results, audit-ready by design." />
@@ -25,7 +25,7 @@
     "@type": "Person",
     "name": "Eric B. Grynspan",
     "jobTitle": "Data Engineer",
-    "description": "Data Engineer building real-time RCM denial prevention, AI governance pipelines, and claims intelligence on Kafka, LLM tool-use, FHIR R4, Snowflake, and dbt.",
+    "description": "Data Engineer, healthcare and fintech: real-time denial prevention, AI governance and claims intelligence on Kafka, LLM tool-use, FHIR R4, Snowflake and dbt, plus market-data pipelines on Airflow and AWS.",
     "url": "https://ericg1212.github.io",
     "sameAs": [
       "https://www.linkedin.com/in/ericgrynspan/",
@@ -43,18 +43,18 @@
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
     :root {
-      --bg: #0a0e17;
-      --surface: #111827;
-      --surface-2: #1a2235;
-      --border: #1f2d45;
-      --border-hover: #2d4a7a;
-      --text: #e2e8f0;
-      --text-muted: #64748b;
-      --text-secondary: #94a3b8;
-      --accent: #3b82f6;
-      --accent-soft: #1d3a6e;
-      --accent-glow: rgba(59, 130, 246, 0.08);
-      --green: #10b981;
+      --bg: #0F1B2D;
+      --surface: #16263D;
+      --surface-2: #1C3150;
+      --border: #2A3F5C;
+      --border-hover: #56B4E9;
+      --text: #E8EEF6;
+      --text-muted: #A9B8CC;
+      --text-secondary: #C3CFDD;
+      --accent: #56B4E9;
+      --accent-soft: #2E5F8A;
+      --accent-glow: rgba(86, 180, 233, 0.10);
+      --green: #009E73;
     }
 
     body {
@@ -270,6 +270,16 @@
       color: var(--text);
       background: var(--accent-glow);
     }
+    .kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.6rem; margin-top: 1.25rem; }
+    .kpi { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 0.7rem 0.8rem; }
+    .kpi b { display: block; font-size: 1.35rem; font-weight: 700; color: #fff; letter-spacing: -0.3px; }
+    .kpi span { font-size: 0.74rem; color: var(--text-muted); }
+    .chips { display: flex; flex-wrap: wrap; gap: 0.35rem; margin-top: 0.6rem; }
+    .chip { font-size: 0.7rem; font-weight: 600; padding: 0.15rem 0.55rem; border-radius: 4px; background: var(--accent-glow); color: var(--accent); border: 1px solid var(--accent-soft); }
+    .chip-ci { color: var(--green); border-color: rgba(0,158,115,0.4); background: rgba(0,158,115,0.10); }
+    .group-label { font-size: 0.78rem; font-weight: 700; color: var(--accent); margin: 1.4rem 0 0.6rem; letter-spacing: 0.04em; text-transform: uppercase; }
+    .header .links-section { margin-top: 1.1rem; }
+    @media (max-width: 560px) { .kpis { grid-template-columns: repeat(2, 1fr); } }
   </style>
 </head>
 <body>
@@ -282,8 +292,18 @@
       </div>
       <div class="role">Data Engineer &middot; Healthcare &amp; Fintech</div>
       <p class="bio">
-        I build data pipelines from ingestion through controls, tests, and monitoring, with production experience across healthcare and finance. At Siemens I ran the financial ETL behind month-end reporting and cut it from 4-6 hours to 30 minutes.
+        I build data pipelines from ingestion through controls, tests, and monitoring, with production experience across healthcare and finance. In production, I ran the financial ETL behind month-end reporting and cut it from 4-6 hours to 30 minutes.
       </p>
+      <div class="kpis">
+        <div class="kpi"><b>600+</b><span>automated tests</span></div>
+        <div class="kpi"><b>495K</b><span>claims processed</span></div>
+        <div class="kpi"><b>85%</b><span>resolved with no LLM call</span></div>
+        <div class="kpi"><b>+92%</b><span>Sharpe premium (fintech)</span></div>
+      </div>
+      <div class="links-section">
+        <a class="link-btn" href="https://www.linkedin.com/in/ericgrynspan/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="link-btn" href="https://github.com/ericg1212" target="_blank" rel="noopener">GitHub</a>
+      </div>
     </div>
 
     <div class="principles-section">
@@ -319,6 +339,7 @@
 
     <div class="projects-section">
       <div class="section-label">Selected work</div>
+      <div class="group-label">Healthcare</div>
       <img class="project-img" src="img/series.png" alt="Three projects, one claim lifecycle: Cleared before submission, Denied after a denial, Trust but Verify wherever AI touches data" width="1280" height="420" loading="lazy" style="margin-bottom:1.25rem" />
       <div class="projects">
         <div class="project">
@@ -330,7 +351,7 @@
           <div class="project-desc">
             <span class="project-stat"><span class="hi">~85% resolved by rules with no LLM call &middot; $0.0119 per claim measured live.</span></span>
             Streams claims through a deterministic rules gate before submission; an LLM handles only the edge cases, and every action is audit-logged with the rule behind it.
-            <span class="project-stat">Kafka &middot; Python &middot; Snowflake &middot; dbt &middot; Dagster &middot; 316 tests &middot; CI green.</span>
+            <div class="chips"><span class="chip">Healthcare</span><span class="chip">Kafka &middot; Snowflake &middot; dbt &middot; Dagster</span><span class="chip">316 tests</span><span class="chip chip-ci">CI green</span></div>
           </div>
           <img class="project-img" src="img/cleared_results.png" alt="Cleared results at a glance" width="1100" height="540" loading="lazy" />
         </div>
@@ -341,10 +362,11 @@
             </a>
           </div>
           <div class="project-desc">
-            <span class="project-stat"><span class="hi">257K denials sorted by cause &middot; $1.2M+ in systematic denials (modeled).</span></span>
+            <span class="project-stat"><span class="hi">495K claims processed &middot; 257K denials sorted by cause &middot; $1.2M+ in systematic denials (modeled).</span></span>
             Separates denials with a fixable upstream cause from the catch-all bucket, so teams fix root causes instead of reworking claims one at a time.
-            <span class="project-stat">FHIR R4 &middot; Python &middot; Snowflake &middot; dbt (12 models) &middot; Dagster &middot; 113 tests &middot; CI green.</span>
+            <div class="chips"><span class="chip">Healthcare</span><span class="chip">FHIR R4 &middot; Snowflake &middot; dbt &middot; Dagster</span><span class="chip">113 tests</span><span class="chip chip-ci">CI green</span></div>
           </div>
+          <img class="project-img" src="img/denied_results.png" alt="Denied results at a glance" width="1100" height="540" loading="lazy" />
         </div>
         <div class="project">
           <div class="project-header">
@@ -355,9 +377,13 @@
           <div class="project-desc">
             <span class="project-stat"><span class="hi">Every AI-enriched record routed to trusted or review, with a stated reason.</span></span>
             LLM enrichment is cross-checked by a deterministic rules engine and an LLM-as-Judge blind audit, so no model grades its own work.
-            <span class="project-stat">FHIR R4 &middot; Snowflake &middot; dbt &middot; Dagster &middot; Pydantic &middot; 36 tests &middot; CI green.</span>
+            <div class="chips"><span class="chip">Healthcare</span><span class="chip">FHIR R4 &middot; Snowflake &middot; dbt &middot; Dagster</span><span class="chip">36 tests</span><span class="chip chip-ci">CI green</span></div>
           </div>
+          <img class="project-img" src="img/tbv_results.png" alt="Trust but Verify results at a glance" width="1100" height="540" loading="lazy" />
         </div>
+      </div>
+      <div class="group-label">Fintech</div>
+      <div class="projects">
         <div class="project">
           <div class="project-header">
             <a href="https://github.com/ericg1212/sharpe-premium-pipeline" target="_blank" rel="noopener">
@@ -366,9 +392,10 @@
           </div>
           <div class="project-desc">
             <span class="project-stat"><span class="hi">+92% Sharpe ratio premium for companies that build their own AI (directional).</span></span>
-            Four Airflow DAGs load market, SEC filing, and macro data into a partitioned S3 lake, queried through Glue and Athena and surfaced in Power BI.
-            <span class="project-stat">Airflow &middot; S3 &middot; Glue &middot; Athena &middot; Terraform &middot; 184 tests &middot; CI green.</span>
+            Airflow DAGs load market, SEC filing, and macro data into a partitioned S3 lake, queried through Glue and Athena and surfaced in Power BI.
+            <div class="chips"><span class="chip">Fintech</span><span class="chip">Airflow &middot; S3 &middot; Glue &middot; Athena &middot; Terraform</span><span class="chip">184 tests</span><span class="chip chip-ci">CI green</span></div>
           </div>
+          <img class="project-img" src="img/sharpe_results.png" alt="Sharpe Premium results at a glance" width="1100" height="540" loading="lazy" />
         </div>
       </div>
     </div>
