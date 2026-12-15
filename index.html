@@ -10,6 +10,10 @@
   <meta property="og:description" content="Real-time RCM denial prevention, AI governance, and claims intelligence — Kafka streaming, LLM tool-use, FHIR R4. New York, NY." />
   <meta property="og:url" content="https://ericg1212.github.io" />
   <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://ericg1212.github.io/img/og.png" />
+  <meta property="og:image:width" content="1280" />
+  <meta property="og:image:height" content="640" />
+  <meta name="twitter:card" content="summary_large_image" />
   <link rel="canonical" href="https://ericg1212.github.io/" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -223,6 +227,7 @@
       line-height: 1.6;
     }
 
+    .project-img { display: block; width: 100%; height: auto; margin-top: 12px; border-radius: 8px; }
     .project-stat {
       color: var(--text-secondary);
       font-weight: 500;
@@ -274,7 +279,7 @@
       <p class="bio">
         Data Engineer with extensive production data experience across healthcare and finance. I build
         audit-ready pipelines in Python, SQL, Snowflake, and dbt, with deterministic controls that catch
-        claim errors before submission, backed by 500+ automated tests across the four systems below.
+        claim errors before submission, backed by 600+ automated tests across the four systems below.
         Earlier, at Siemens, I ran the financial ETL behind month-end reporting and cut it from 4-6 hours
         to 30 minutes.
       </p>
@@ -315,6 +320,7 @@
             An NCCI-style rules gate screens each claim before submission; Claude tool-use takes edge cases and high-value failures. Auto-corrections pass a 3-condition gate into an append-only audit log, and a kill switch trips on significant, material drift while a 10% holdout measures lift.
             <span class="project-stat">316 tests &middot; CI green.</span>
           </div>
+          <img class="project-img" src="img/cleared_results.png" alt="Cleared results at a glance" width="1100" height="540" loading="lazy" />
         </div>
         <div class="project">
           <div class="project-header">
