@@ -282,7 +282,7 @@
       </div>
       <div class="role">Data Engineer who owns the pipeline end to end &mdash; Healthcare &amp; Financial Data</div>
       <p class="bio">
-        I own data pipelines end to end, from ingestion through controls, tests, and monitoring, with production experience across healthcare and finance. At Siemens I ran the financial ETL behind month-end reporting and cut it from 4-6 hours to 30 minutes. Today I own the four public pipelines below end to end: 600+ automated tests, with deterministic controls built in.
+        I own data pipelines end to end, from ingestion through controls, tests, and monitoring, with production experience across healthcare and finance. At Siemens I ran the financial ETL behind month-end reporting and cut it from 4-6 hours to 30 minutes.
       </p>
     </div>
 
@@ -327,10 +327,9 @@
             </a>
           </div>
           <div class="project-desc">
-            Kafka &rarr; Python &rarr; Snowflake &rarr; dbt &rarr; Dagster.
-            <span class="project-stat"><span class="hi">~85% of claims resolved with no LLM call &middot; $0.0119/claim measured live.</span></span>
-            An NCCI-style rules gate screens each claim before submission; Claude tool-use takes edge cases and high-value failures. Auto-corrections pass a 3-condition gate into an append-only audit log, and a kill switch trips on significant, material drift while a 10% holdout measures lift.
-            <span class="project-stat">316 tests &middot; CI green.</span>
+            <span class="project-stat"><span class="hi">~85% resolved by rules with no LLM call &middot; $0.0119 per claim measured live.</span></span>
+            Streams claims through a deterministic rules gate before submission; an LLM handles only the edge cases, and every action is audit-logged with the rule behind it.
+            <span class="project-stat">Kafka &middot; Python &middot; Snowflake &middot; dbt &middot; Dagster &middot; 316 tests &middot; CI green.</span>
           </div>
           <img class="project-img" src="img/cleared_results.png" alt="Cleared results at a glance" width="1100" height="540" loading="lazy" />
         </div>
@@ -341,10 +340,9 @@
             </a>
           </div>
           <div class="project-desc">
-            FHIR R4 &rarr; Python &rarr; Snowflake &rarr; dbt &rarr; Dagster.
-            <span class="project-stat"><span class="hi">257K denied claims &middot; ~27.6K systematic &middot; $1.2M+ denied amount.</span></span>
-            Classifies every denial by CARC code: systematic denials with a defined upstream fix vs. the default CARC 16 bucket, so teams fix root causes instead of reworking claims one at a time. CMS-modeled data, plus a T2D+CKD real-world-evidence cohort.
-            <span class="project-stat">12 dbt models &middot; 73 dbt + 40 pytest tests &middot; CI green.</span>
+            <span class="project-stat"><span class="hi">257K denials sorted by cause &middot; $1.2M+ in systematic denials (modeled).</span></span>
+            Separates denials with a fixable upstream cause from the catch-all bucket, so teams fix root causes instead of reworking claims one at a time.
+            <span class="project-stat">FHIR R4 &middot; Python &middot; Snowflake &middot; dbt (12 models) &middot; Dagster &middot; 113 tests &middot; CI green.</span>
           </div>
         </div>
         <div class="project">
@@ -354,10 +352,9 @@
             </a>
           </div>
           <div class="project-desc">
-            FHIR R4 &rarr; Snowflake &rarr; dbt &rarr; Dagster.
-            <span class="project-stat"><span class="hi">226 Synthea patients &middot; 25,958 source rows &middot; 6 enrichment categories.</span></span>
-            Pydantic-validated LLM enrichment is cross-checked by a deterministic rules engine and an LLM-as-Judge blind audit, so neither decides alone. Every enriched record routes to <span class="hi">Gold</span> (trusted) or <span class="hi">Review</span> with an explainable, traceable reason.
-            <span class="project-stat">36 pytest tests &middot; CI green.</span>
+            <span class="project-stat"><span class="hi">Every AI-enriched record routed to trusted or review, with a stated reason.</span></span>
+            LLM enrichment is cross-checked by a deterministic rules engine and an LLM-as-Judge blind audit, so no model grades its own work.
+            <span class="project-stat">FHIR R4 &middot; Snowflake &middot; dbt &middot; Dagster &middot; Pydantic &middot; 36 tests &middot; CI green.</span>
           </div>
         </div>
         <div class="project">
@@ -367,10 +364,9 @@
             </a>
           </div>
           <div class="project-desc">
-            Airflow &rarr; S3 &rarr; Glue &rarr; Athena &rarr; Power BI &middot; Terraform IaC.
-            <span class="project-stat"><span class="hi">+92% Sharpe ratio premium for companies that build their own AI vs. integrators.</span></span>
-            Four Airflow DAGs load market prices, SEC 10-K capex and FRED data into Hive-partitioned Parquet on S3, queried through Glue and Athena. GitHub Actions CI with CodeQL. Directional result on 10 large-cap stocks, over three years of market data.
-            <span class="project-stat">184 pytest tests &middot; CI green.</span>
+            <span class="project-stat"><span class="hi">+92% Sharpe ratio premium for companies that build their own AI (directional).</span></span>
+            Four Airflow DAGs load market, SEC filing, and macro data into a partitioned S3 lake, queried through Glue and Athena and surfaced in Power BI.
+            <span class="project-stat">Airflow &middot; S3 &middot; Glue &middot; Athena &middot; Terraform &middot; 184 tests &middot; CI green.</span>
           </div>
         </div>
       </div>
