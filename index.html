@@ -296,8 +296,8 @@
       </p>
       <div class="kpis">
         <div class="kpi"><b>700+</b><span>automated tests</span></div>
-        <div class="kpi"><b>495K</b><span>claims processed</span></div>
-        <div class="kpi"><b>85%</b><span>resolved with no LLM call</span></div>
+        <div class="kpi"><b>534M</b><span>claims covered by CMS denial data</span></div>
+        <div class="kpi"><b>87%</b><span>resolved with no LLM call (stress mix)</span></div>
         <div class="kpi"><b>+92%</b><span>Sharpe premium (fintech)</span></div>
       </div>
       <div class="links-section">
@@ -309,7 +309,7 @@
     <div class="principles-section">
       <div class="section-label">Engineering highlights</div>
       <ul class="principles">
-        <li><strong>Rules before AI</strong>Rules resolve ~85% of claims with no model call; the LLM takes only the ambiguous and high-value cases, at 1.19&cent; per claim measured live.</li>
+        <li><strong>Rules before AI</strong>Rules resolve 87% of claims with no model call in a stress mix with 35% injected violations; the LLM takes only the ambiguous and high-value cases, at 1.19&cent; per claim measured live.</li>
         <li><strong>Measured results</strong>A 10% holdout arm measures lift against a baseline instead of asserting it; drift monitoring trips a kill-switch when results degrade.</li>
         <li><strong>Audit trail</strong>Every automated action records the rule behind it; every AI output is cross-checked and routed to trusted or review with a stated reason.</li>
         <li><strong>Testing and CI</strong>700+ automated tests, CI and CodeQL on every repo, idempotent MERGE loads, and a dead-letter queue with durable quarantine.</li>
@@ -349,9 +349,9 @@
             </a>
           </div>
           <div class="project-desc">
-            <span class="project-stat"><span class="hi">~85% resolved by rules with no LLM call &middot; 1.19&cent; per claim measured live.</span></span>
+            <span class="project-stat"><span class="hi">87% resolved by rules with no LLM call in a 35% violation stress mix &middot; 1.19&cent; per claim measured live.</span></span>
             Streams claims through a deterministic rules gate before submission; an LLM handles only the edge cases, and every action is audit-logged with the rule behind it.
-            <div class="chips"><span class="chip">Healthcare</span><span class="chip">Kafka &middot; Snowflake &middot; dbt &middot; Dagster</span><span class="chip">316 tests</span><span class="chip chip-ci">CI green</span></div>
+            <div class="chips"><span class="chip">Healthcare</span><span class="chip">Kafka &middot; Snowflake &middot; dbt &middot; Dagster</span><span class="chip">324 tests</span><span class="chip chip-ci">CI green</span></div>
           </div>
           <img class="project-img" src="img/cleared_results.png" alt="Cleared results at a glance" width="1100" height="540" loading="lazy" />
         </div>
@@ -362,11 +362,11 @@
             </a>
           </div>
           <div class="project-desc">
-            <span class="project-stat"><span class="hi">495K claims processed &middot; 257K denials sorted by cause &middot; $1.2M+ in systematic denials (modeled).</span></span>
-            Separates denials with a fixable upstream cause from the catch-all bucket, so teams fix root causes instead of reworking claims one at a time.
-            <div class="chips"><span class="chip">Healthcare</span><span class="chip">FHIR R4 &middot; Snowflake &middot; dbt &middot; Dagster</span><span class="chip">113 tests</span><span class="chip chip-ci">CI green</span></div>
+            <span class="project-stat"><span class="hi">534M claims from 135 insurers &middot; 15.7% denied &middot; 138 tests, published totals pinned in CI.</span></span>
+            Shows why insurers deny marketplace claims, using CMS data. Process reasons outnumber medical necessity more than 5 to 1.
+            <div class="chips"><span class="chip">Healthcare</span><span class="chip">FHIR R4 &middot; Snowflake &middot; dbt &middot; Dagster</span><span class="chip">138 tests</span><span class="chip chip-ci">CI green</span></div>
           </div>
-          <img class="project-img" src="img/denied_results.png" alt="Denied results at a glance" width="1100" height="540" loading="lazy" />
+          <img class="project-img" src="img/denied_results.png" alt="Denied results at a glance" width="1100" height="440" loading="lazy" />
         </div>
         <div class="project">
           <div class="project-header">
