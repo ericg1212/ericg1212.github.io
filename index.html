@@ -309,7 +309,7 @@
     <div class="principles-section">
       <div class="section-label">Engineering highlights</div>
       <ul class="principles">
-        <li><strong>Rules before AI</strong>Rules resolve 87% of claims with no model call in a stress mix with 35% injected violations; the LLM takes only the ambiguous and high-value cases, at 1.19&cent; per claim measured live.</li>
+        <li><strong>Rules before AI</strong>Rules resolve 87% of claims with no model call in a stress mix with 35% injected violations; the LLM takes only the ambiguous and high-value cases, at about 1.5&cent; per claim measured live.</li>
         <li><strong>Measured results</strong>A 10% holdout arm measures lift against a baseline instead of asserting it; drift monitoring trips a kill-switch when results degrade.</li>
         <li><strong>Audit trail</strong>Every automated action records the rule behind it; every AI output is cross-checked and routed to trusted or review with a stated reason.</li>
         <li><strong>Testing and CI</strong>700+ automated tests, CI and CodeQL on every repo, idempotent MERGE loads, and a dead-letter queue with durable quarantine.</li>
@@ -349,11 +349,11 @@
             </a>
           </div>
           <div class="project-desc">
-            <span class="project-stat"><span class="hi">87% resolved by rules with no LLM call in a 35% violation stress mix &middot; 1.19&cent; per claim measured live.</span></span>
+            <span class="project-stat"><span class="hi">Rules settle 87% of claims with no LLM call in a 35% violation stress mix &middot; Claude judges the rest at about 1.5&cent; each, measured live.</span></span>
             Streams claims through a deterministic rules gate before submission; an LLM handles only the edge cases, and every action is audit-logged with the rule behind it.
             <div class="chips"><span class="chip">Healthcare</span><span class="chip">Kafka &middot; Snowflake &middot; dbt &middot; Dagster</span><span class="chip">324 tests</span><span class="chip chip-ci">CI green</span></div>
           </div>
-          <img class="project-img" src="img/cleared_results.png" alt="Cleared results at a glance" width="1100" height="540" loading="lazy" />
+          <img class="project-img" src="img/cleared_results.png" alt="Cleared results: 87% of claims settled by rules with no AI call; Claude applied the right rule on 96% of 300 claims, graded by a second AI; 1.5 cents on average per claim routed to Claude (1.19 cents across all 300 test claims); of every 100 claims, 65 pass the rules, 22 are caught by rules and 13 go to Claude" width="1100" height="820" loading="lazy" />
         </div>
         <div class="project">
           <div class="project-header">
@@ -362,11 +362,11 @@
             </a>
           </div>
           <div class="project-desc">
-            <span class="project-stat"><span class="hi">534M claims from 135 insurers &middot; 15.7% denied &middot; 138 tests, published totals pinned in CI.</span></span>
-            Shows why insurers deny marketplace claims, using CMS data. Process reasons outnumber medical necessity more than 5 to 1.
+            <span class="project-stat"><span class="hi">A 102x overcount, caught and fixed: 54.4B claims becomes the true 534M &middot; 15.7% denied.</span></span>
+            CMS repeats each insurer's totals on every plan row, so Denied counts each of the 135 insurers once and shows why they deny claims. Process reasons outnumber medical necessity more than 5 to 1.
             <div class="chips"><span class="chip">Healthcare</span><span class="chip">FHIR R4 &middot; Snowflake &middot; dbt &middot; Dagster</span><span class="chip">138 tests</span><span class="chip chip-ci">CI green</span></div>
           </div>
-          <img class="project-img" src="img/denied_results.png" alt="Denied results at a glance" width="1100" height="440" loading="lazy" />
+          <img class="project-img" src="img/denied_results.png" alt="Denied results: a 102x overcount removed, 534M in-network claims, 83.9M denied (15.7%); with the count fixed, the top 3 named reasons are administrative 18.1%, service excluded 15.4%, referral required 10.8%" width="1100" height="820" loading="lazy" />
         </div>
         <div class="project">
           <div class="project-header">
@@ -375,11 +375,11 @@
             </a>
           </div>
           <div class="project-desc">
-            <span class="project-stat"><span class="hi">166 judged records, 100% routed to trusted or review with a stated reason &middot; 13 rule checks.</span></span>
+            <span class="project-stat"><span class="hi">No AI output passes unchecked: 24 checks across rules, AI scores and a second AI as judge &middot; all 166 judged records routed with a stated reason.</span></span>
             LLM enrichment is cross-checked by a deterministic rules engine and an LLM-as-Judge blind audit, so no model grades its own work.
             <div class="chips"><span class="chip">Healthcare</span><span class="chip">FHIR R4 &middot; Snowflake &middot; dbt &middot; Dagster</span><span class="chip">131 tests</span><span class="chip chip-ci">CI green</span></div>
           </div>
-          <img class="project-img" src="img/tbv_results.png" alt="Trust but Verify results at a glance" width="1100" height="540" loading="lazy" />
+          <img class="project-img" src="img/tbv_results.png" alt="Trust but Verify results: 100% of 166 judged records routed with a reason, 24 checks in place, 131 automated tests; the 24 checks are 13 rules, 6 AI quality scores and 5 judge triggers" width="1100" height="820" loading="lazy" />
         </div>
       </div>
       <div class="group-label">Fintech</div>
@@ -391,11 +391,11 @@
             </a>
           </div>
           <div class="project-desc">
-            <span class="project-stat"><span class="hi">+92% Sharpe ratio premium for companies that build their own AI (directional).</span></span>
+            <span class="project-stat"><span class="hi">AI builders beat AI buyers by 92% on average Sharpe ratio (1.77 vs. 0.92) over three years of market data (directional).</span></span>
             Airflow DAGs load market, SEC filing, and macro data into a partitioned S3 lake, queried through Glue and Athena and surfaced in Power BI.
             <div class="chips"><span class="chip">Fintech</span><span class="chip">Airflow &middot; S3 &middot; Glue &middot; Athena &middot; Terraform</span><span class="chip">184 tests</span><span class="chip chip-ci">CI green</span></div>
           </div>
-          <img class="project-img" src="img/sharpe_results.png" alt="Sharpe Premium results at a glance" width="1100" height="540" loading="lazy" />
+          <img class="project-img" src="img/sharpe_results.png" alt="Sharpe Premium results: companies that build their own AI averaged a 1.77 Sharpe ratio, 92% above those that rent it (0.92) and 6.5x legacy software (0.27); Nvidia, which sells the chips to both, reached 2.91" width="1100" height="820" loading="lazy" />
         </div>
       </div>
     </div>
